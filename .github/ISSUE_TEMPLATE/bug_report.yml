@@ -38,8 +38,8 @@ body:
     id: version
     attributes:
       label: Launcher Version
-      description: Look at the title bar or Settings panel (e.g. 2.7.0.9).
-      placeholder: "e.g. 2.7.0.9"
+      description: Look at the bottom-right corner of the launcher or the Settings tab (e.g. 2.7.2.0).
+      placeholder: "e.g. 2.7.2.0"
     validations:
       required: true
 
@@ -68,7 +68,7 @@ body:
     id: logs
     attributes:
       label: Log Files
-      description: Drag and drop your Player.log or LogOutput.log here, or paste relevant error lines.
+      description: Drag and drop your Player.log (or BepInEx LogOutput.log if installed) here, or paste relevant error lines.
       placeholder: Drag and drop files here (or paste error text)
     validations:
       required: false
@@ -80,5 +80,5 @@ body:
       options:
         - label: I launched through the launcher's PLAY button (EAC disabled).
           required: true
-        - label: I have at least 15 GB free disk space on the install drive.
+        - label: I have at least 35 GB free disk space for a fresh install (or 15 GB for updates).
           required: false
