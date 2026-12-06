@@ -2,92 +2,104 @@
 
 # Undead Legacy Mod Launcher
 
-[![Launcher](https://img.shields.io/github/v/release/SM1ThaYe/UndeadLegacyModLauncher?include_prereleases&label=Launcher&color=blue)](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/releases/latest)
+[![Launcher](https://img.shields.io/github/v/release/SM1ThaYe/UndeadLegacyModLauncher?include_prereleases&label=Launcher&color=blue)](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/releases)
 [![License](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue.svg)](#requirements)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(64--bit)-blue.svg)](#requirements)
 [![Game](https://img.shields.io/badge/7%20Days%20to%20Die-v2.6%20b14-orange.svg)](https://7daystodie.com/)
 [![Mod](https://img.shields.io/badge/Undead%20Legacy-v2.7.40-2ea44f.svg)](https://ul.subquake.com)
 
 An official standalone utility for installing, updating, and playing<br>Subquake's Undead Legacy overhaul mod for 7 Days to Die.
 
-<img width="800" alt="Undead Legacy Mod Launcher" src="https://github.com/user-attachments/assets/3095e956-ac90-4a87-8bc5-387df9f2cd89" />
+<img width="850" alt="Undead Legacy Mod Launcher - Home" src="ModLauncher_Home.png" />
+
+<details>
+<summary>More Screenshots (Backups &amp; Tools / Settings)</summary>
+<br>
+<img width="820" alt="Undead Legacy Mod Launcher - Backups and Tools" src="ModLauncher_Tools.png" />
+<br><br>
+<img width="820" alt="Undead Legacy Mod Launcher - Settings" src="ModLauncher_Settings.png" />
+</details>
 
 </div>
 
 ## Highlights
 
-- **Portable**: No installation required. Runs directly from any folder.
-- **Keeps Steam Clean**: Clones the game into a separate folder so your normal Steam 7 Days to Die install is never modified.
-- **Safe Save Games**: All saves, settings, and player data are isolated in `./UserData/`, completely separate from your vanilla worlds.
-- **Automatic Backups**: Automatically zips up your save files before applying any game updates.
-- **Smart Downloads**: Fast multi-part streaming with progress tracking, pause, resume, and cancel controls.
-- **File Verifier**: Scans and automatically repairs missing or corrupted files.
-- **Official Patch Notes**: Reads the live changelogs directly from `ul.subquake.com`.
+- **Ultra-Lightweight Native C++ App**: Single `1.56 MB` standalone `.exe` built cleanly with native Windows rendering. Zero Python/Nuitka packer overhead and fast startup.
+- **Truly Portable (Zero Clutter)**: Everything runs from the folder containing the `.exe`. Never writes files to `%APPDATA%`, `%TEMP%`, or the Windows Registry.
+- **3-Tab Frosted-Glass Interface**: Crisp dark wasteland UI with adaptive scaling across 1080p, 1440p, 4K, and smaller screens across **Home**, **Backups & Tools**, and **Settings**.
+- **Keeps Steam Clean**: Clones your Steam install into a separate folder (`./Subquakes_Undead_Legacy` by default) so your base 7 Days to Die installation stays untouched.
+- **Safe Save Games & Snapshot Manager**: Isolates saves and worlds inside `./UserData/`, automatically zips backups before mod updates (keeping the 3 newest snapshots), and includes one-click manual backups and restores.
+- **Fast Multi-Part Streaming & Differential Updates**: Resumable TLS 1.2/1.3 downloads with CRC32 file matching so updates only write changed files and safely skip identical ones.
+- **Deep File Integrity Scanner**: Verifies game executables, XML files, and Undead Legacy overhaul modules, with one-click repair if anything is missing or corrupted.
+- **Official Patch Notes**: Displays grouped changelogs (`ADDED`, `CHANGED`, `FIXED`) fetched via a lightweight single request from `ul.subquake.com/patch-notes`.
 
 ## Download
 
-Download the latest official build from the **[GitHub Releases page](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/releases/latest)**.
+Download the latest build from the **[GitHub Releases page](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/releases)**.
 
-The release archive contains the standalone portable executable. Extract the archive into a dedicated folder of your choice (e.g. `D:\UndeadLegacyLauncher`) and run `Undead Legacy Mod Launcher.exe`.
+No installer or extraction is needed -- it is a single portable executable (`1.56 MB`). Place the downloaded `.exe` into its own dedicated folder (for example `D:\UndeadLegacyLauncher\Undead Legacy Mod Launcher.exe`) and run it.
+
+> [!NOTE]
+> New GitHub releases include a **SHA-256 checksum** in the release notes so you can verify your download is authentic and untouched.
 
 ## Requirements
 
-- **Operating System**: Windows 10 or Windows 11 (64-bit). *(Windows 8.1 may work, but is not officially supported. macOS and Linux are not supported.)*
-- **Base Game**: A clean install of 7 Days to Die (v2.6 b14) on Steam.
-- **Disk Space**: At least 15 GB free disk space on your chosen install drive.
+- **Operating System**: Windows 10 or Windows 11 (64-bit). *(macOS and Linux are not supported.)*
+- **Base Game**: A clean install of *7 Days to Die* (`v2.6 b14` Steam Beta branch) on Steam.
+- **Disk Space**:
+  - **Launcher only**: ~`2 MB` (`1.56 MB` `.exe` plus tiny settings/cache JSON files beside it).
+  - **Fresh standalone install**: **At least `35 GB` free** during setup (~`27 GB` permanent once ~`6.5 GB` of temporary download archives auto-delete, plus room for worlds and rolling save backups).
+  - **Updating an existing install (or installing without cloning)**: ~`15 GB` free during download and sync (~`7 GB` mod files permanent).
 
 ## Quick Start
 
-1. Start `Undead Legacy Mod Launcher.exe`.
-2. Confirm your Steam 7 Days to Die folder when prompted on first launch.
-3. Click **INSTALL** to download and unpack the mod files.
-4. When finished, click **PLAY** to start the game.
+1. Place the downloaded `.exe` in a dedicated folder (for example `D:\UndeadLegacyLauncher`).
+2. Start `Undead Legacy Mod Launcher.exe` and confirm your Steam *7 Days to Die* folder when prompted on first launch.
+3. Click **INSTALL** to clone the base game, download the mod parts, and unpack everything automatically.
+4. Once finished, click **PLAY** to launch Undead Legacy.
 
 ### Updating Later
-- **Updating the Launcher**: Replace your existing `.exe` with the new version from Releases. All paths and settings are preserved automatically.
-- **Updating the Mod**: When an update is released, the launcher notifies you on startup. Click **UPDATE** to sync the latest files. (Your custom modlets and save games are not affected).
+
+- **Updating the Launcher**: Replace your existing `.exe` with the newer `.exe` from Releases. Your `config.json`, installed mod folder, custom modlets, and saves are preserved automatically.
+- **Updating the Mod**: The launcher checks for new Undead Legacy releases on startup. When an update appears, click **UPDATE** to back up your saves and sync only changed mod files (your custom modlets and saves stay safe).
+
+## Save Files, Backups & Tools
+
+- **Isolated Saves**: Worlds and player profiles are stored inside `<ModFolder>\UserData\Saves\` by default (`<ModFolder>` is `./Subquakes_Undead_Legacy` next to the launcher unless changed).
+- **Automatic & Manual Backups**: Snapshots are saved to `<ModFolder>\UserData\Backups\` with rolling 3-archive retention. You can also create or restore snapshots anytime from **Backups & Tools**.
+- **Safe Mod Uninstall**: Using **Uninstall Mod Files** clears modded game files for a clean reinstall while keeping your nested `UserData` saves and backups intact.
 
 ## Troubleshooting & Important Notes
 
-- **Game takes 30 to 60 seconds to open after clicking PLAY**:  
-  Undead Legacy is massive with thousands of custom models and textures. When you click PLAY, the button locks to prevent duplicate clicks while Unity loads in the background. It has not frozen; give it up to a minute to reach the main menu.
+- **Game takes 30 to 60 seconds to open after clicking PLAY**:
+  Undead Legacy loads thousands of custom models and textures into Unity. After clicking **PLAY**, give it up to a minute to reach the main menu.
 
-- **Game crashes with EasyAntiCheat (EAC) error**:  
-  Undead Legacy uses custom code patches that EAC will block. Always start the game through the launcher's **PLAY** button (which automatically bypasses EAC) rather than launching from Steam.
+- **Game crashes with EasyAntiCheat (EAC) error**:
+  Undead Legacy uses custom code patches that EAC blocks. Always launch the game via the launcher's **PLAY** button (which passes `-noeac`) rather than starting directly from Steam.
 
-- **Windows SmartScreen or Antivirus popup**:  
-  Because this is a free community tool without an expensive commercial certificate, Windows may show *"Windows protected your PC"*. The launcher is 100% safe. Click **"More info"** -> **"Run anyway"**, or add the launcher folder to your antivirus exclusions.
+- **Windows SmartScreen popup on first launch**:
+  Because this is free community software without a paid commercial code-signing certificate, Windows may show *"Windows protected your PC"* right after a new version is uploaded. Verify the SHA-256 hash listed on the Release page, then click **More info -> Run anyway**.
 
-- **Download or extraction seems stuck near the end**:  
-  Windows Search Indexer is scanning new files in the background. Open Task Manager (`Ctrl` + `Shift` + `Esc`), find **Windows Search**, and click **End Task** to immediately speed it up.
+- **Extraction or file scan feels slow near the end**:
+  Windows Search Indexer or real-time antivirus scanning of thousands of new extracted assets can slow disk writes. Installing in a dedicated game folder outside protected system directories keeps everything fast.
 
-- **"Access is Denied" or permission errors**:  
-  Make sure the launcher is placed in a normal folder (e.g. `D:\UndeadLegacyLauncher` or `C:\Games\UndeadLegacy`) and not inside a restricted Windows system directory like `C:\Program Files`.
+- **"Access is Denied" or permission errors**:
+  Keep the launcher in a normal folder like `D:\UndeadLegacyLauncher` or `C:\Games\UndeadLegacy`, not inside `C:\Program Files`, `Desktop`, or a OneDrive-synced folder.
 
-- **Steam Overlay not working**:  
-  Steam overlay is not supported because the game runs directly from your standalone folder. If you want the overlay, you can add `7DaysToDie.exe` as a non-Steam shortcut in Steam.
-
-- **Game crashes or red console errors**:  
-  Grab your `Player.log` (press `Win` + `R`, paste `%USERPROFILE%\AppData\LocalLow\The Fun Pimps\7 Days To Die\`) and submit a report on our **[Bug Tracker](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/issues/new/choose)**.
-
-## Save Files & Backups
-
-- **Save Location**: All worlds and player data are stored in `<LauncherFolder>\UserData\Saves\`.
-- **Automatic Backups**: The launcher automatically zips your save folder into `<LauncherFolder>\UserData\Backups\` before any mod update is extracted, keeping the 3 most recent backups to save disk space.
+- **Steam Overlay not working**:
+  Because Undead Legacy runs as a standalone clone outside Steam, Steam Overlay does not attach automatically. You can add the modded folder's `7DaysToDie.exe` as a Non-Steam Game if you want overlay support.
 
 ## Log Locations & Bug Reports
 
-If you experience an issue or crash, please include your log files:
+If you experience an issue or crash, please include the relevant log files:
 
-- **Game Logs (`Player.log` & `Player-prev.log`)**:  
-  Press `Win` + `R`, paste:  
-  `%USERPROFILE%\AppData\LocalLow\The Fun Pimps\7 Days To Die\`  
-  and press **Enter** to open your log folder directly.
-- **Mod & Harmony Logs**: `<LauncherFolder>\Subquakes_Undead_Legacy\BepInEx\LogOutput.log`
-- **Launcher Debug Log**: `<LauncherFolder>\update_debug.log`
+- **Game Logs (`Player.log` & `Player-prev.log`)**:
+  Press `Win` + `R`, paste:
+  `%USERPROFILE%\AppData\LocalLow\The Fun Pimps\7 Days To Die\`
+  and press **Enter**.
+- **Overhaul / Harmony Logs**: `<ModFolder>\BepInEx\LogOutput.log`
 
-Found a bug? Report it here with your logs attached:  
-**[Submit a Bug Report](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/issues/new/choose)** or reach out in the official Undead Legacy Discord.
+Found a launcher bug? Report it on the **[Bug Tracker](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/issues/new/choose)** or ask in the official Undead Legacy Discord.
 
 ## About the Code & License
 
@@ -103,6 +115,6 @@ The Undead Legacy Mod Launcher is closed-source freeware, created and maintained
 - [Undead Legacy Official Site](https://ul.subquake.com)
 - [Official Patch Notes](https://ul.subquake.com/patch-notes)
 - [Mod Download](https://ul.subquake.com/download)
-- [Launcher Releases](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/releases/latest)
+- [Launcher Releases](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/releases)
 
 (c) 2026 SMiThaYe & Subquake
