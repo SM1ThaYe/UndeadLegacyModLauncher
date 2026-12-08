@@ -38,8 +38,8 @@ body:
     id: version
     attributes:
       label: Launcher Version
-      description: Look at the bottom-right corner of the launcher or the Settings tab (e.g. 2.7.2.0).
-      placeholder: "e.g. 2.7.2.0"
+      description: Look at the bottom-right corner of the launcher or the Settings tab (e.g. 2.7.2.1).
+      placeholder: "e.g. 2.7.2.1"
     validations:
       required: true
 
