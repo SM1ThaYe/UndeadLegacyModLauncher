@@ -24,7 +24,7 @@ A standalone desktop tool for installing, updating, and playing<br>Subquake's Un
 
 ## Main Features
 
-- **Small Native Windows App:** Single `1.61 MB` standalone `.exe` written in C++ with native Windows rendering, so it starts quickly with no Python or packer overhead.
+- **Small Native Windows App:** Single `1.62 MB` standalone `.exe` written in C++ with native Windows rendering, so it starts quickly with no Python or packer overhead.
 - **Portable Setup:** Everything runs from the folder containing the `.exe`, keeping only `config.json` and `patch_notes_cache.json` beside it. Nothing is written to `%APPDATA%`, `%TEMP%`, or the Windows Registry.
 - **3-Tab Interface:** Clean layout across **Home**, **Backups & Tools**, and **Settings** with automatic scaling for 1080p, 1440p, 4K, and smaller laptop screens.
 - **Keeps Steam Clean:** Copies your Steam install into a separate folder (`./Subquakes_Undead_Legacy` by default) so your base 7 Days to Die game stays untouched.
@@ -37,7 +37,7 @@ A standalone desktop tool for installing, updating, and playing<br>Subquake's Un
 
 Grab the latest build from the **[GitHub Releases page](https://github.com/SM1ThaYe/UndeadLegacyModLauncher/releases)**.
 
-No installer or extraction is needed. It is a single portable executable (`1.61 MB`). Put the downloaded `.exe` into its own folder (for example `D:\UndeadLegacyLauncher\Undead Legacy Mod Launcher.exe`) and run it.
+No installer or extraction is needed. It is a single portable executable (`1.62 MB`). Put the downloaded `.exe` into its own folder (for example `D:\UndeadLegacyLauncher\Undead Legacy Mod Launcher.exe`) and run it.
 
 > [!IMPORTANT]
 > **Windows SmartScreen Warning on First Run:** Because this is free community software without a paid commercial code-signing certificate, Windows may show *"Windows protected your PC"* until the build gathers download reputation. Check the **SHA-256 hash** and **VirusTotal scan link** on the Release page, then click **More info -> Run anyway**.
@@ -47,7 +47,7 @@ No installer or extraction is needed. It is a single portable executable (`1.61 
 - **Operating System:** Windows 10 or Windows 11 (64-bit) with the standard Microsoft Visual C++ 2015-2022 (x64) runtime *(installed automatically by Steam with 7 Days to Die)*. *(macOS and Linux are not supported.)*
 - **Base Game:** A clean install of *7 Days to Die* (`v2.6 b14` Steam Beta branch: in Steam right-click **7 Days to Die -> Properties -> Betas -> v2.6 b14**).
 - **Disk Space:**
-  - **Launcher only:** Around `2 MB` (`1.61 MB` `.exe` plus tiny settings/cache JSON files beside it).
+  - **Launcher only:** Around `2 MB` (`1.62 MB` `.exe` plus tiny settings/cache JSON files beside it).
   - **Fresh standalone install:** At least `35 GB` free during setup (around `27 GB` permanent once temporary archives auto-delete, plus room for worlds and save backups).
   - **Updating an existing install (or installing without cloning):** Around `15 GB` free during download and sync (around `7 GB` permanent).
   - **Installing onto a different drive:** Keep at least `8 GB` free on the launcher `.exe` drive for temporary download archives (or `16 GB` if using split binary archive parts).
